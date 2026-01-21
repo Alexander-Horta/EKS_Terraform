@@ -1,0 +1,1 @@
+The goal of this project is to define in terraform a code an EKS Cluster and all its supporting resources so that one can be quickly spun up for the purpose of POCs, testing, or etc.  The end result will assume no AWS knowledge and will allow someone to spin up an EKS environment easily, with several options to customize your deployment.
