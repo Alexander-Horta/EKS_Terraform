@@ -1,4 +1,4 @@
-variable "vpc-id" {}
+variable "vpc_id" {}
 
 variable "eks_cluster_role" {}
 
@@ -11,3 +11,5 @@ variable "eks_subnet_2" {}
 variable "instance_type" {
   default = "t3.small"
 }
+
+variable "node_security_group" {}

@@ -10,6 +10,10 @@ resource aws_eks_cluster "poc_cluster" {
       var.eks_subnet_1,
       var.eks_subnet_2
     ]
+
+    security_group_ids = [
+      var.node_security_group
+    ]
    }
   access_config {
     authentication_mode = "API"
