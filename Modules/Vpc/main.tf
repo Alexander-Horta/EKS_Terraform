@@ -1,5 +1,7 @@
 resource "aws_vpc" "vpc_1" {
   cidr_block = var.cidr_block
+  enable_dns_support = true
+  enable_dns_hostnames = true
   tags = {
     Name = "EKS_POC_VPC"
   }
