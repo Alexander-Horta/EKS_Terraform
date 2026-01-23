@@ -41,3 +41,15 @@ resource aws_vpc_security_group_ingress_rule "eks_https_ingress_rule" {
   to_port = 443
   security_group_id = aws_security_group.eks_security_group.id
 }
+
+resource aws_vpc_security_group_ingress_rule "eks_self_ingress_rule" {
+  referenced_security_group_id = aws_security_group.eks_security_group.id
+  ip_protocol = -1
+  security_group_id = aws_security_group.eks_security_group.id
+}
+
+resource aws_vpc_security_group_egress_rule "eks_self_egress_rule" {
+  referenced_security_group_id = aws_security_group.eks_security_group.id
+  ip_protocol = -1
+  security_group_id = aws_security_group.eks_security_group.id
+}
