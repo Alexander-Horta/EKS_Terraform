@@ -19,7 +19,19 @@ resource aws_eks_cluster "poc_cluster" {
     authentication_mode = "API"
     bootstrap_cluster_creator_admin_permissions = true
   }
-  
+  storage_config {
+    block_storage {
+      enabled = true
+    }
+  }
+  compute_config {
+    enabled = true
+  }
+  kubernetes_network_config {
+    elastic_load_balancing {
+      enabled = true
+    }
+  }
 }
 
 #Node Group Definition
@@ -54,3 +66,4 @@ resource aws_eks_node_group "poc_node_group" {
   }
 
 }
+
